@@ -1,0 +1,11 @@
+
+.completed-task {
+    text-decoration: line-through;
+    color: gray;
+    background-color: #f8f9fa;
+}
+
+
+.list-group-item {
+    transition: all 0.2s;
+}
